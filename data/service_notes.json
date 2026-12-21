@@ -1,0 +1,998 @@
+[
+  {
+    "job_id": "AF-0001",
+    "vehicle": "2012 Hyundai i30",
+    "job_type": "Brake pad replacement",
+    "category": "Braking",
+    "parts": [
+      {
+        "name": "front brake pads",
+        "quantity": 1
+      },
+      {
+        "name": "wear sensor",
+        "quantity": 1
+      },
+      {
+        "name": "brake cleaner",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.4,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 72.0,
+    "labour_cost_gbp": 105.0,
+    "total_price_gbp": 177.0,
+    "currency": "GBP",
+    "warranty_note": "12 months or 12,000 miles on supplied parts; wear excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0002",
+    "vehicle": "2012 Honda Civic",
+    "job_type": "Front brake disc and pad replacement",
+    "category": "Braking",
+    "parts": [
+      {
+        "name": "front brake discs",
+        "quantity": 1
+      },
+      {
+        "name": "brake pads",
+        "quantity": 1
+      },
+      {
+        "name": "brake cleaner",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.2,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 189.0,
+    "labour_cost_gbp": 176.0,
+    "total_price_gbp": 365.0,
+    "currency": "GBP",
+    "warranty_note": "12 months or 12,000 miles on supplied parts; wear excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0003",
+    "vehicle": "2017 Toyota Corolla",
+    "job_type": "Brake fluid change",
+    "category": "Braking",
+    "parts": [
+      {
+        "name": "DOT 4 brake fluid",
+        "quantity": 1
+      },
+      {
+        "name": "bleed nipples",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.9,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 36.5,
+    "labour_cost_gbp": 58.5,
+    "total_price_gbp": 95.0,
+    "currency": "GBP",
+    "warranty_note": "12 months against workmanship defects; fluid contamination excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0004",
+    "vehicle": "2020 Vauxhall Astra",
+    "job_type": "Battery test and replacement",
+    "category": "Electrical",
+    "parts": [
+      {
+        "name": "12V battery",
+        "quantity": 1
+      },
+      {
+        "name": "terminal protectant",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.8,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 151.0,
+    "labour_cost_gbp": 64.0,
+    "total_price_gbp": 215.0,
+    "currency": "GBP",
+    "warranty_note": "24-month battery manufacturer warranty; fitting 12 months.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0005",
+    "vehicle": "2019 Hyundai i30",
+    "job_type": "Alternator replacement",
+    "category": "Electrical",
+    "parts": [
+      {
+        "name": "alternator",
+        "quantity": 1
+      },
+      {
+        "name": "auxiliary belt",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.6,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 312.0,
+    "labour_cost_gbp": 169.0,
+    "total_price_gbp": 481.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0006",
+    "vehicle": "2015 Volkswagen Golf",
+    "job_type": "Starter motor replacement",
+    "category": "Electrical",
+    "parts": [
+      {
+        "name": "starter motor",
+        "quantity": 1
+      },
+      {
+        "name": "electrical connector",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 172.0,
+    "labour_cost_gbp": 150.0,
+    "total_price_gbp": 322.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0007",
+    "vehicle": "2020 Toyota Corolla",
+    "job_type": "Engine oil and filter service",
+    "category": "Routine service",
+    "parts": [
+      {
+        "name": "engine oil (5L)",
+        "quantity": 1
+      },
+      {
+        "name": "oil filter",
+        "quantity": 1
+      },
+      {
+        "name": "sump washer",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.8,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 51.0,
+    "labour_cost_gbp": 60.0,
+    "total_price_gbp": 111.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on workmanship; oil and filter are service consumables.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0008",
+    "vehicle": "2019 Toyota Corolla",
+    "job_type": "Major scheduled service",
+    "category": "Routine service",
+    "parts": [
+      {
+        "name": "engine oil",
+        "quantity": 1
+      },
+      {
+        "name": "oil filter",
+        "quantity": 1
+      },
+      {
+        "name": "air filter",
+        "quantity": 1
+      },
+      {
+        "name": "cabin filter",
+        "quantity": 1
+      },
+      {
+        "name": "spark plugs",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.5,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 128.5,
+    "labour_cost_gbp": 162.5,
+    "total_price_gbp": 291.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on workmanship; consumables excluded from parts warranty.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0009",
+    "vehicle": "2018 Vauxhall Astra",
+    "job_type": "Air filter replacement",
+    "category": "Routine service",
+    "parts": [
+      {
+        "name": "engine air filter",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.3,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 24.5,
+    "labour_cost_gbp": 19.5,
+    "total_price_gbp": 44.0,
+    "currency": "GBP",
+    "warranty_note": "12 months against defective supplied part; routine blockage excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0010",
+    "vehicle": "2022 Toyota Corolla",
+    "job_type": "Cabin filter replacement",
+    "category": "Routine service",
+    "parts": [
+      {
+        "name": "pollen filter",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.4,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 15.0,
+    "labour_cost_gbp": 32.0,
+    "total_price_gbp": 47.0,
+    "currency": "GBP",
+    "warranty_note": "12 months against defective supplied part.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0011",
+    "vehicle": "2020 Hyundai i30",
+    "job_type": "Coolant leak diagnosis",
+    "category": "Cooling",
+    "parts": [
+      {
+        "name": "coolant top-up",
+        "quantity": 1
+      },
+      {
+        "name": "pressure-test dye",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 24.0,
+    "labour_cost_gbp": 75.0,
+    "total_price_gbp": 99.0,
+    "currency": "GBP",
+    "warranty_note": "Diagnostic fee only; no repair warranty until a repair is authorised.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0012",
+    "vehicle": "2019 Hyundai i30",
+    "job_type": "Radiator replacement",
+    "category": "Cooling",
+    "parts": [
+      {
+        "name": "radiator",
+        "quantity": 1
+      },
+      {
+        "name": "coolant",
+        "quantity": 1
+      },
+      {
+        "name": "hose clips",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 3.2,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 256.0,
+    "labour_cost_gbp": 256.0,
+    "total_price_gbp": 512.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied radiator and workmanship; impact damage excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0013",
+    "vehicle": "2015 Skoda Octavia",
+    "job_type": "Thermostat replacement",
+    "category": "Cooling",
+    "parts": [
+      {
+        "name": "thermostat",
+        "quantity": 1
+      },
+      {
+        "name": "coolant",
+        "quantity": 1
+      },
+      {
+        "name": "housing seal",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.8,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 133.0,
+    "labour_cost_gbp": 117.0,
+    "total_price_gbp": 250.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0014",
+    "vehicle": "2020 Vauxhall Astra",
+    "job_type": "Water pump replacement",
+    "category": "Cooling",
+    "parts": [
+      {
+        "name": "water pump",
+        "quantity": 1
+      },
+      {
+        "name": "coolant",
+        "quantity": 1
+      },
+      {
+        "name": "drive belt",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 3.0,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 190.0,
+    "labour_cost_gbp": 225.0,
+    "total_price_gbp": 415.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0015",
+    "vehicle": "2019 Nissan Qashqai",
+    "job_type": "Air-conditioning recharge",
+    "category": "Climate control",
+    "parts": [
+      {
+        "name": "R134a refrigerant",
+        "quantity": 1
+      },
+      {
+        "name": "leak-detection dye",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 45.0,
+    "labour_cost_gbp": 80.0,
+    "total_price_gbp": 125.0,
+    "currency": "GBP",
+    "warranty_note": "30-day recharge service guarantee; leaks and component faults excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0016",
+    "vehicle": "2019 Honda Civic",
+    "job_type": "A/C compressor replacement",
+    "category": "Climate control",
+    "parts": [
+      {
+        "name": "A/C compressor",
+        "quantity": 1
+      },
+      {
+        "name": "receiver drier",
+        "quantity": 1
+      },
+      {
+        "name": "refrigerant",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 4.0,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 496.0,
+    "labour_cost_gbp": 260.0,
+    "total_price_gbp": 756.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied compressor; refrigerant and pre-existing leaks excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0017",
+    "vehicle": "2020 Toyota Corolla",
+    "job_type": "Tyre puncture repair",
+    "category": "Tyres",
+    "parts": [
+      {
+        "name": "tyre repair patch",
+        "quantity": 1
+      },
+      {
+        "name": "valve",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.5,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 12.0,
+    "labour_cost_gbp": 32.5,
+    "total_price_gbp": 44.5,
+    "currency": "GBP",
+    "warranty_note": "No warranty for new punctures, sidewall damage or unsafe tyre condition.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0018",
+    "vehicle": "2021 Toyota Corolla",
+    "job_type": "Two front tyres supplied and fitted",
+    "category": "Tyres",
+    "parts": [
+      {
+        "name": "2 tyres",
+        "quantity": 1
+      },
+      {
+        "name": "2 valves",
+        "quantity": 1
+      },
+      {
+        "name": "balancing weights",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 195.0,
+    "labour_cost_gbp": 70.0,
+    "total_price_gbp": 265.0,
+    "currency": "GBP",
+    "warranty_note": "Manufacturer tyre warranty applies; road hazards and wear excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0019",
+    "vehicle": "2012 Honda Civic",
+    "job_type": "Wheel alignment",
+    "category": "Tyres",
+    "parts": [
+      {
+        "name": "alignment adjustment",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.8,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 15.0,
+    "labour_cost_gbp": 52.0,
+    "total_price_gbp": 67.0,
+    "currency": "GBP",
+    "warranty_note": "14-day adjustment check; impact damage or worn suspension excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0020",
+    "vehicle": "2016 Hyundai i30",
+    "job_type": "Suspension shock absorber replacement",
+    "category": "Suspension",
+    "parts": [
+      {
+        "name": "2 shock absorbers",
+        "quantity": 1
+      },
+      {
+        "name": "mounting hardware",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 3.0,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 192.0,
+    "labour_cost_gbp": 240.0,
+    "total_price_gbp": 432.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0021",
+    "vehicle": "2021 Honda Civic",
+    "job_type": "Front lower control arm replacement",
+    "category": "Suspension",
+    "parts": [
+      {
+        "name": "control arm",
+        "quantity": 1
+      },
+      {
+        "name": "ball joint",
+        "quantity": 1
+      },
+      {
+        "name": "fasteners",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.4,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 222.0,
+    "labour_cost_gbp": 168.0,
+    "total_price_gbp": 390.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0022",
+    "vehicle": "2013 Vauxhall Astra",
+    "job_type": "Clutch kit replacement",
+    "category": "Transmission",
+    "parts": [
+      {
+        "name": "clutch kit",
+        "quantity": 1
+      },
+      {
+        "name": "release bearing",
+        "quantity": 1
+      },
+      {
+        "name": "gearbox oil",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 5.5,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 477.5,
+    "labour_cost_gbp": 412.5,
+    "total_price_gbp": 890.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts; normal clutch wear and misuse excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0023",
+    "vehicle": "2018 Skoda Octavia",
+    "job_type": "Manual gearbox oil change",
+    "category": "Transmission",
+    "parts": [
+      {
+        "name": "gearbox oil",
+        "quantity": 1
+      },
+      {
+        "name": "drain plug washer",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 70.0,
+    "labour_cost_gbp": 80.0,
+    "total_price_gbp": 150.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on workmanship; leaks from existing seals excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0024",
+    "vehicle": "2022 Vauxhall Astra",
+    "job_type": "Automatic transmission diagnostic",
+    "category": "Transmission",
+    "parts": [
+      {
+        "name": "diagnostic scan",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.2,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 30.0,
+    "labour_cost_gbp": 90.0,
+    "total_price_gbp": 120.0,
+    "currency": "GBP",
+    "warranty_note": "Diagnostic report only; repair estimate supplied separately.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0025",
+    "vehicle": "2015 Skoda Octavia",
+    "job_type": "Exhaust rear silencer replacement",
+    "category": "Exhaust",
+    "parts": [
+      {
+        "name": "rear silencer",
+        "quantity": 1
+      },
+      {
+        "name": "exhaust clamp",
+        "quantity": 1
+      },
+      {
+        "name": "mount",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.6,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 172.0,
+    "labour_cost_gbp": 112.0,
+    "total_price_gbp": 284.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied silencer; corrosion elsewhere excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0026",
+    "vehicle": "2020 Toyota Corolla",
+    "job_type": "Oxygen sensor replacement",
+    "category": "Engine management",
+    "parts": [
+      {
+        "name": "oxygen sensor",
+        "quantity": 1
+      },
+      {
+        "name": "anti-seize compound",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.1,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 153.5,
+    "labour_cost_gbp": 71.5,
+    "total_price_gbp": 225.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied sensor and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0027",
+    "vehicle": "2022 Toyota Corolla",
+    "job_type": "Engine misfire diagnosis",
+    "category": "Engine management",
+    "parts": [
+      {
+        "name": "diagnostic scan",
+        "quantity": 1
+      },
+      {
+        "name": "inspection materials",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.3,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 44.0,
+    "labour_cost_gbp": 91.0,
+    "total_price_gbp": 135.0,
+    "currency": "GBP",
+    "warranty_note": "Diagnostic fee only; cause and repair cost require further testing.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0028",
+    "vehicle": "2013 Toyota Corolla",
+    "job_type": "Timing belt kit replacement",
+    "category": "Engine",
+    "parts": [
+      {
+        "name": "timing belt kit",
+        "quantity": 1
+      },
+      {
+        "name": "tensioner",
+        "quantity": 1
+      },
+      {
+        "name": "water pump",
+        "quantity": 1
+      },
+      {
+        "name": "coolant",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 5.0,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 495.0,
+    "labour_cost_gbp": 325.0,
+    "total_price_gbp": 820.0,
+    "currency": "GBP",
+    "warranty_note": "24 months or 24,000 miles on supplied kit; whichever comes first.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0029",
+    "vehicle": "2020 Toyota Corolla",
+    "job_type": "Spark plug replacement",
+    "category": "Engine",
+    "parts": [
+      {
+        "name": "4 spark plugs",
+        "quantity": 1
+      },
+      {
+        "name": "dielectric grease",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 90.0,
+    "labour_cost_gbp": 75.0,
+    "total_price_gbp": 165.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0030",
+    "vehicle": "2022 Nissan Qashqai",
+    "job_type": "Engine mount replacement",
+    "category": "Engine",
+    "parts": [
+      {
+        "name": "engine mount",
+        "quantity": 1
+      },
+      {
+        "name": "mounting bolts",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 165.0,
+    "labour_cost_gbp": 150.0,
+    "total_price_gbp": 315.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied part and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0031",
+    "vehicle": "2017 Ford Focus",
+    "job_type": "Windscreen wiper replacement",
+    "category": "Visibility",
+    "parts": [
+      {
+        "name": "front wiper blade set",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.3,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 30.0,
+    "labour_cost_gbp": 21.0,
+    "total_price_gbp": 51.0,
+    "currency": "GBP",
+    "warranty_note": "90-day defect cover; rubber wear and environmental damage excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0032",
+    "vehicle": "2018 Hyundai i30",
+    "job_type": "Headlamp bulb replacement",
+    "category": "Visibility",
+    "parts": [
+      {
+        "name": "H7 headlamp bulb",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.4,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 17.0,
+    "labour_cost_gbp": 26.0,
+    "total_price_gbp": 43.0,
+    "currency": "GBP",
+    "warranty_note": "90-day defect cover on supplied bulb.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0033",
+    "vehicle": "2017 Hyundai i30",
+    "job_type": "Vehicle diagnostic scan",
+    "category": "Diagnostics",
+    "parts": [
+      {
+        "name": "OBD diagnostic scan",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.6,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 28.0,
+    "labour_cost_gbp": 42.0,
+    "total_price_gbp": 70.0,
+    "currency": "GBP",
+    "warranty_note": "Diagnostic service only; intermittent faults may require extended testing.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0034",
+    "vehicle": "2018 Honda Civic",
+    "job_type": "Pre-purchase vehicle inspection",
+    "category": "Inspection",
+    "parts": [
+      {
+        "name": "inspection checklist",
+        "quantity": 1
+      },
+      {
+        "name": "road-test materials",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate_gbp_per_hour": 75.0,
+    "parts_cost_gbp": 42.5,
+    "labour_cost_gbp": 112.5,
+    "total_price_gbp": 155.0,
+    "currency": "GBP",
+    "warranty_note": "Inspection reflects vehicle condition at time of assessment; no repair warranty.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0035",
+    "vehicle": "2020 Ford Focus",
+    "job_type": "MOT failure re-test preparation",
+    "category": "Inspection",
+    "parts": [
+      {
+        "name": "inspection materials",
+        "quantity": 1
+      },
+      {
+        "name": "minor consumables",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.2,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 17.0,
+    "labour_cost_gbp": 78.0,
+    "total_price_gbp": 95.0,
+    "currency": "GBP",
+    "warranty_note": "Preparation only; pass outcome is not guaranteed.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0036",
+    "vehicle": "2018 Ford Focus",
+    "job_type": "Fuel filter replacement",
+    "category": "Fuel system",
+    "parts": [
+      {
+        "name": "fuel filter",
+        "quantity": 1
+      },
+      {
+        "name": "seals",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.3,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 80.0,
+    "labour_cost_gbp": 91.0,
+    "total_price_gbp": 171.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied parts and workmanship.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0037",
+    "vehicle": "2015 Vauxhall Astra",
+    "job_type": "Fuel injector cleaning",
+    "category": "Fuel system",
+    "parts": [
+      {
+        "name": "injector cleaning solution",
+        "quantity": 1
+      },
+      {
+        "name": "seals",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.4,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 68.0,
+    "labour_cost_gbp": 91.0,
+    "total_price_gbp": 159.0,
+    "currency": "GBP",
+    "warranty_note": "30-day service guarantee; existing injector faults excluded.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0038",
+    "vehicle": "2012 Volkswagen Golf",
+    "job_type": "Power steering fluid leak inspection",
+    "category": "Steering",
+    "parts": [
+      {
+        "name": "inspection materials",
+        "quantity": 1
+      },
+      {
+        "name": "fluid top-up",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 0.9,
+    "labour_rate_gbp_per_hour": 70.0,
+    "parts_cost_gbp": 27.0,
+    "labour_cost_gbp": 63.0,
+    "total_price_gbp": 90.0,
+    "currency": "GBP",
+    "warranty_note": "Inspection only; repair estimate follows diagnosis.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0039",
+    "vehicle": "2012 Toyota Corolla",
+    "job_type": "Track rod end replacement",
+    "category": "Steering",
+    "parts": [
+      {
+        "name": "track rod end",
+        "quantity": 1
+      },
+      {
+        "name": "locking nut",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.7,
+    "labour_rate_gbp_per_hour": 80.0,
+    "parts_cost_gbp": 104.0,
+    "labour_cost_gbp": 136.0,
+    "total_price_gbp": 240.0,
+    "currency": "GBP",
+    "warranty_note": "12 months on supplied part and workmanship; alignment charged separately.",
+    "sample_note": true
+  },
+  {
+    "job_id": "AF-0040",
+    "vehicle": "2017 Volkswagen Golf",
+    "job_type": "DPF warning diagnostic",
+    "category": "Emissions",
+    "parts": [
+      {
+        "name": "diagnostic scan",
+        "quantity": 1
+      },
+      {
+        "name": "DPF pressure test",
+        "quantity": 1
+      }
+    ],
+    "labour_hours": 1.4,
+    "labour_rate_gbp_per_hour": 65.0,
+    "parts_cost_gbp": 63.0,
+    "labour_cost_gbp": 91.0,
+    "total_price_gbp": 154.0,
+    "currency": "GBP",
+    "warranty_note": "Diagnostic service only; regeneration or replacement quoted separately.",
+    "sample_note": true
+  }
+]
