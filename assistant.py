@@ -26,7 +26,8 @@ def answer(question, retriever, args):
     if not hits:  # nothing relevant: refuse without calling the model
         return REFUSAL, []
     prompt = build_prompt(args.prompt, hits, question)
-    reply = ask_llm(prompt, model=args.model, host=args.host)
+    reply = ask_llm(prompt, model=args.model, host=args.host,
+                    provider=getattr(args, "provider", "local"))
     if REFUSAL_TOKEN in reply:
         return REFUSAL, hits
     return reply, hits
@@ -37,7 +38,8 @@ def main():
     ap.add_argument("question", nargs="?", help="customer question (omit for interactive mode)")
     ap.add_argument("--notes", default="data/service_notes.json", help="JSON or SQLite notes file from Task 1")
     ap.add_argument("--prompt", default="prompt.txt")
-    ap.add_argument("--model", default=os.getenv("OLLAMA_MODEL", "llama3.2:3b"))
+    ap.add_argument("--provider", choices=["local", "groq"], default=os.getenv("MODEL_PROVIDER", "local"))
+    ap.add_argument("--model", help="override the provider's default model")
     ap.add_argument("--host", default=os.getenv("OLLAMA_HOST", "http://localhost:11434"))
     ap.add_argument("--top-k", type=int, default=3)
     ap.add_argument("--min-score", type=float, default=0.12)

@@ -1,4 +1,4 @@
-# AutoFix Workshop Assistant (Task 2)
+# AutoFix Workshop Assistant
 
 A command-line assistant that answers customer questions using only
 AutoFix Workshop's sample service notes. If the notes do not cover the
@@ -8,7 +8,7 @@ question, it says it does not know instead of guessing.
 
 1. `retriever.py` finds the 3 most relevant service notes (TF-IDF and cosine similarity, scikit-learn).
 2. `assistant.py` puts those notes and the question into the prompt stored in `prompt.txt`.
-3. `llm.py` sends the prompt to a local model (Llama 3.2 3B through Ollama).
+3. `llm.py` sends the prompt to the chosen model: local Llama 3.2 3B through Ollama (default) or `openai/gpt-oss-20b` hosted on Groq.
 4. The assistant prints the answer and the notes it used, or a polite refusal.
 
 It refuses in two ways:
@@ -30,6 +30,17 @@ python assistant.py "how much to replace brake pads on a Hyundai i30"
 Run `python assistant.py` with no question for interactive mode (press Enter on an empty line to quit).
 
 To run the tests: `python -m pytest -q`
+
+### Choosing the model
+
+The local model is the default. To use Groq, create an API key at console.groq.com and set it in your terminal (PowerShell shown). Never commit the key.
+
+```
+$env:GROQ_API_KEY="your-key"
+python assistant.py "how much to replace brake pads on a Hyundai i30" --provider groq
+```
+
+You can also set `MODEL_PROVIDER` to `local` or `groq`, or override the model name with `--model`.
 
 ## Example: question covered by the notes
 
@@ -80,7 +91,7 @@ Sorry, I couldn't get an answer right now. (Cannot reach Ollama. Is it running? 
 |---|---|
 | `assistant.py` | Command-line program and refusal logic |
 | `retriever.py` | Loads notes and finds the best matches |
-| `llm.py` | Calls the local Ollama model |
+| `llm.py` | Calls the local Ollama model or the Groq model |
 | `prompt.txt` | The prompt, kept separate so it can be edited and tested |
 | `data/service_notes.json` | Sample service notes from Task 1 |
 | `test_retriever.py` | Tests for the retrieval step |
@@ -90,6 +101,7 @@ Sorry, I couldn't get an answer right now. (Cannot reach Ollama. Is it running? 
 
 - It only knows the fictional sample notes, so it cannot quote real prices.
 - Keyword search can miss questions worded differently from the notes.
+- With Groq, the question and the matching notes are sent to an outside service.
 - The small model can still make mistakes, so a person should check replies.
 - It answers about the exact car and job in the notes, and refuses when the notes do not cover a car or job.
 - The small model once reported the parts cost (£72.0) instead of the total price (£177.0). The prompt now tells it to use the total, and three repeat runs all gave £177.0, but replies should still be checked.
@@ -154,7 +166,7 @@ Refused correctly when it should refuse:  15/15
 Overall: 39/40
 ```
 
-The one failure was W06 (the warranty on a 2017 Toyota Corolla brake fluid change). The assistant refused although the notes cover it, in every evaluation run and in three further direct runs. Retrieval was not the cause: the right note (AF-0003) ranked first with a score of 0.48, well above the 0.12 threshold, and it was the only note passed to the model. The small model still replied `NOT_IN_NOTES`, so this is an over-refusal by the model. I left the case unchanged because it is a fair question. Ideas to try in Task 5: tell the prompt that the `warranty_note` field gives the warranty terms, or compare a second model.
+The one failure was W06 (the warranty on a 2017 Toyota Corolla brake fluid change). The assistant refused although the notes cover it, in every evaluation run and in three further direct runs. Retrieval was not the cause: the right note (AF-0003) ranked first with a score of 0.48, well above the 0.12 threshold, and it was the only note passed to the model. The small model still replied `NOT_IN_NOTES`, so this is an over-refusal by the model. I left the case unchanged because it is a fair question. The second model tested in Task 4 answered W06 correctly, which suggests the problem lies with the small local model. An idea to try in Task 5: tell the prompt that the `warranty_note` field gives the warranty terms.
 
 ### Limits of the scoring
 
@@ -173,3 +185,43 @@ The one failure was W06 (the warranty on a 2017 Toyota Corolla brake fluid chang
 | `show_notes.py` | Looks up notes by vehicle or job |
 | `test_scoring.py` | Tests for the scoring rules and the test file |
 | `update_readme.py` | Writes this section from the latest results |
+
+## Model comparison (Task 4)
+
+Both models ran the same 40 test cases on 25 December 2026.
+
+```
+python compare.py
+```
+
+This needs Ollama running and `GROQ_API_KEY` set. It saves `comparison_results.md` (summary table) and `comparison_results.csv` (every reply).
+
+| Measure | Local: llama3.2:3b | Groq: openai/gpt-oss-20b |
+|---|---|---|
+| Accuracy | 39/40 (97.5%) | 40/40 (100%) |
+| Refusal rate (expected 37.5%) | 40.0% | 37.5% |
+| Errors | 0 | 0 |
+| Avg input tokens per reply | 371 | 404 |
+| Avg output tokens per reply | 18 | 34 |
+| Estimated cost per reply (USD) | $0 API fee | $0.000040 |
+| Avg seconds per model call | 20.12 | 1.27 |
+
+Token counts are those reported by each model's API. Averages per reply cover all 40 cases, including those refused by the search step without calling a model.
+
+Price source: https://console.groq.com/docs/models (paid list price, $0.075 input and $0.30 output per 1M tokens). The local figure excludes electricity and hardware.
+
+### Decision: use Groq (gpt-oss-20b)
+
+It answered all 40 cases correctly and was about 16 times faster, so customers are not left waiting. The cost is small: about $0.04 per 1,000 questions at paid list price.
+
+**The trade-off:** questions and service notes are sent to an outside company, it needs internet, and the free tier has request limits. The local model keeps data on the workshop's PC and has no API fee, but it was slow and wrongly refused one warranty question (W06).
+
+The accuracy gap is only one case in a single run, so speed is the main reason for this choice. If privacy or working offline matters more, choose the local model.
+
+### Files added for Task 4
+
+| File | Purpose |
+|---|---|
+| `compare.py` | Runs both models on the test cases and compares them |
+| `comparison_results.md` | Side-by-side results table |
+| `comparison_results.csv` | Every reply, with tokens, cost and time |

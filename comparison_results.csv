@@ -1,0 +1,105 @@
+﻿provider,model,id,label,reason,refused,tokens_in,tokens_out,cost_usd,seconds,reply
+local,llama3.2:3b,P01,correct,,False,650,22,0.0,47.99,The total price for cabin filter replacement on a 2022 Toyota Corolla is £47.0.
+local,llama3.2:3b,P02,correct,,False,507,25,0.0,21.21,The total price for battery test and replacement on a 2020 Vauxhall Astra is £215.00.
+local,llama3.2:3b,P03,correct,,False,349,31,0.0,16.66,The total price for the Coolant leak diagnosis job (AF-0011) on a 2020 Hyundai i30 is £99.00.
+local,llama3.2:3b,P04,correct,,False,357,33,0.0,16.05,"For a fuel injector cleaning job on your 2015 Vauxhall Astra, the total price is £159.00. This includes parts and labour."
+local,llama3.2:3b,P05,correct,,False,486,22,0.0,18.82,The total price for oxygen sensor replacement on a 2020 Toyota Corolla is £225.00.
+local,llama3.2:3b,P06,correct,,False,518,46,0.0,27.06,The total price for exhaust rear silencer replacement on a 2015 Skoda Octavia is £284.00. This includes parts_cost_gbp (£172.0) and labour_cost_gbp (£112.0).
+local,llama3.2:3b,P07,correct,,False,477,23,0.0,19.79,The labour charge for windscreen wiper replacement on a 2017 Ford Focus is £21.0.
+local,llama3.2:3b,P08,correct,,False,500,50,0.0,25.58,"According to the service notes, the labour charge for the radiator replacement job on a 2019 Hyundai i30 is £256.00. This includes labour hours of 3.2 hours at a rate of £80.00 per hour."
+local,llama3.2:3b,P09,correct,,False,501,28,0.0,20.96,"According to the service notes, the alternator replacement job on a 2019 Hyundai i30 takes 2.6 labour hours."
+local,llama3.2:3b,P10,correct,,False,599,27,0.0,26.14,"According to the service notes, a Vehicle diagnostic scan on a 2017 Hyundai i30 takes 0.6 labour hours."
+local,llama3.2:3b,P11,correct,,False,542,25,0.0,22.72,The parts cost for the clutch kit replacement on a 2013 Vauxhall Astra is £477.5.
+local,llama3.2:3b,P12,correct,,False,488,24,0.0,19.61,The parts cost for the Spark plug replacement job on a 2020 Toyota Corolla is £90.0.
+local,llama3.2:3b,T01,correct,,False,339,24,0.0,13.02,The part used for the automatic transmission diagnostic on a 2022 Vauxhall Astra is: diagnostic scan.
+local,llama3.2:3b,T02,correct,,False,493,18,0.0,19.64,The alignment adjustment part is used for wheel alignment on a 2012 Honda Civic.
+local,llama3.2:3b,T03,correct,,False,655,44,0.0,31.99,"For thermostat replacement on a 2015 Skoda Octavia, the following parts are used:
+
+* Thermostat
+* Coolant
+* Housing seal
+
+These parts are listed in service note AF-0013."
+local,llama3.2:3b,T04,correct,,False,350,27,0.0,14.2,"The parts used for MOT failure re-test preparation on a 2020 Ford Focus are:
+
+* inspection materials
+* minor consumables"
+local,llama3.2:3b,T05,correct,,False,601,23,0.0,24.45,"The parts used for fuel filter replacement on a 2018 Ford Focus are:
+
+- fuel filter
+- seals"
+local,llama3.2:3b,T06,correct,,False,474,26,0.0,20.25,"The parts used for engine misfire diagnosis on a 2022 Toyota Corolla are:
+
+- Diagnostic scan
+- Inspection materials"
+local,llama3.2:3b,T07,correct,,False,674,44,0.0,32.65,"The parts used for water pump replacement on a 2020 Vauxhall Astra are:
+
+- Water pump
+- Coolant
+- Drive belt
+
+These parts are listed in service note AF-0014."
+local,llama3.2:3b,W01,correct,,False,357,23,0.0,13.31,"The warranty note states that there is a 12-month warranty on workmanship, excluding leaks from existing seals."
+local,llama3.2:3b,W02,correct,,False,364,28,0.0,15.34,The warranty on the Front lower control arm replacement for a 2021 Honda Civic is 12 months on supplied parts and workmanship.
+local,llama3.2:3b,W03,correct,,False,338,19,0.0,12.46,The warranty note states that there is a 90-day defect cover on the supplied bulb.
+local,llama3.2:3b,W04,correct,,False,354,29,0.0,15.31,The warranty on engine mount replacement for a 2022 Nissan Qashqai is 12 months on the supplied part and workmanship.
+local,llama3.2:3b,W05,correct,,False,354,21,0.0,13.29,The warranty note states that there is a 12-month warranty on the supplied parts and workmanship.
+local,llama3.2:3b,W06,wrong,"refused, but the notes do have the answer",True,356,5,0.0,10.1,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R01,correctly refused,,True,663,5,0.0,23.24,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R02,correctly refused,,True,498,5,0.0,15.95,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R03,correctly refused,,True,621,5,0.0,22.03,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R04,correctly refused,,True,345,5,0.0,10.39,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R05,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R06,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,R07,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O01,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O02,correctly refused,,True,488,5,0.0,15.98,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O03,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O04,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O05,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O06,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O07,correctly refused,,True,523,5,0.0,17.52,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+local,llama3.2:3b,O08,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,P01,correct,,False,691,38,6.322499999999999e-05,1.59,Cabin filter replacement on a 2022 Toyota Corolla costs £47.00.
+groq,openai/gpt-oss-20b,P02,correct,,False,549,47,5.5275e-05,1.25,The total price for a battery test and replacement on a 2020 Vauxhall Astra is £215.0.
+groq,openai/gpt-oss-20b,P03,correct,,False,395,37,4.0725e-05,1.39,2020 Hyundai i30 coolant leak diagnosis: £99.0.
+groq,openai/gpt-oss-20b,P04,correct,,False,401,45,4.3575e-05,1.56,Fuel injector cleaning for a 2015 Vauxhall Astra: £159.00.
+groq,openai/gpt-oss-20b,P05,correct,,False,526,56,5.625e-05,2.19,The oxygen sensor replacement for a 2020 Toyota Corolla costs £225.00.
+groq,openai/gpt-oss-20b,P06,correct,,False,564,48,5.6699999999999996e-05,1.63,The total price for an exhaust rear silencer replacement on a 2015 Skoda Octavia is £284.0.
+groq,openai/gpt-oss-20b,P07,correct,,False,522,48,5.3549999999999994e-05,1.17,The labour charge for the windscreen wiper replacement on a 2017 Ford Focus is £21.0.
+groq,openai/gpt-oss-20b,P08,correct,,False,543,46,5.4525e-05,1.15,Labour charge: £256.00 for the radiator replacement on a 2019 Hyundai i30.
+groq,openai/gpt-oss-20b,P09,correct,,False,544,45,5.43e-05,1.41,2.6 labour hours.
+groq,openai/gpt-oss-20b,P10,correct,,False,643,29,5.6924999999999995e-05,1.38,0.6 labour hours.
+groq,openai/gpt-oss-20b,P11,correct,,False,586,38,5.535e-05,1.49,Parts cost for the clutch kit replacement on a 2013 Vauxhall Astra: £477.5.
+groq,openai/gpt-oss-20b,P12,correct,,False,528,45,5.31e-05,1.16,Parts cost for the spark plug replacement on a 2020 Toyota Corolla is £90.0.
+groq,openai/gpt-oss-20b,T01,correct,,False,383,37,3.9825e-05,1.19,The diagnostic uses a **diagnostic scan**.
+groq,openai/gpt-oss-20b,T02,correct,,False,539,46,5.4225e-05,1.39,The wheel alignment for the 2012 Honda Civic uses an **alignment adjustment** part.
+groq,openai/gpt-oss-20b,T03,correct,,False,700,47,6.659999999999999e-05,1.8,"Parts used for the thermostat replacement on a 2015 Skoda Octavia are:
+- thermostat
+- coolant
+- housing seal"
+groq,openai/gpt-oss-20b,T04,correct,,False,396,29,3.84e-05,1.62,The parts used are: inspection materials and minor consumables.
+groq,openai/gpt-oss-20b,T05,correct,,False,644,50,6.33e-05,1.19,The fuel filter replacement for a 2018 Ford Focus uses a **fuel filter** and **seals**.
+groq,openai/gpt-oss-20b,T06,correct,,False,517,43,5.1674999999999996e-05,1.06,"Parts used for engine misfire diagnosis on a 2022 Toyota Corolla: diagnostic scan, inspection materials."
+groq,openai/gpt-oss-20b,T07,correct,,False,716,69,7.439999999999999e-05,0.95,"The water pump replacement on a 2020 Vauxhall Astra uses the following parts: water pump, coolant, and drive belt."
+groq,openai/gpt-oss-20b,W01,correct,,False,402,63,4.905e-05,1.09,The manual gearbox oil change on a 2018 Skoda Octavia comes with a 12‑month warranty on workmanship. Leaks from existing seals are excluded.
+groq,openai/gpt-oss-20b,W02,correct,,False,409,45,4.4174999999999996e-05,1.16,The warranty on the front lower control arm replacement for a 2021 Honda Civic is 12 months on supplied parts and workmanship.
+groq,openai/gpt-oss-20b,W03,correct,,False,384,53,4.4699999999999996e-05,1.26,The headlamp bulb replacement on a 2018 Hyundai i30 comes with a 90‑day defect cover on the supplied bulb.
+groq,openai/gpt-oss-20b,W04,correct,,False,399,47,4.4025e-05,1.03,The warranty on the engine mount replacement for a 2022 Nissan Qashqai is 12 months on the supplied part and workmanship.
+groq,openai/gpt-oss-20b,W05,correct,,False,397,28,3.8175e-05,0.84,Warranty: 12 months on supplied parts and workmanship.
+groq,openai/gpt-oss-20b,W06,correct,,False,399,64,4.9125e-05,0.98,The warranty on the brake fluid change for a 2017 Toyota Corolla is **12 months** against workmanship defects (fluid contamination excluded).
+groq,openai/gpt-oss-20b,R01,correctly refused,,True,706,50,6.794999999999998e-05,1.25,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R02,correctly refused,,True,541,35,5.1074999999999995e-05,0.95,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R03,correctly refused,,True,663,48,6.4125e-05,1.02,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R04,correctly refused,,True,390,19,3.495e-05,0.87,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R05,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R06,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,R07,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O01,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O02,correctly refused,,True,533,30,4.8975000000000005e-05,1.33,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O03,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O04,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O05,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O06,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O07,correctly refused,,True,569,22,4.9275e-05,1.06,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
+groq,openai/gpt-oss-20b,O08,correctly refused,,True,0,0,0.0,0,I don't know - the workshop's service notes don't cover that. Please contact the workshop directly for help.
