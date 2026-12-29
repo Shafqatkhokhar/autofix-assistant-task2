@@ -29,3 +29,7 @@ streamlit run app.py
 - "Assistant is unavailable": check the key in the app's secrets and Groq's free request limits, then the app logs.
 - App is asleep: free apps sleep when unused. Press the button on the page to wake it.
 - Every visitor uses the same key, so heavy use can reach the free daily limit.
+
+## Which model the web page uses
+
+app.py uses Groq by default, so it needs GROQ_API_KEY, even on your own PC. The command-line assistant.py uses the local model by default. To run the web page with Ollama instead, set $env:MODEL_PROVIDER="local" before streamlit run app.py.
