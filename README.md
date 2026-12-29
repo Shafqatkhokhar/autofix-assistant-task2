@@ -4,6 +4,15 @@ A command-line assistant that answers customer questions using only
 AutoFix Workshop's sample service notes. If the notes do not cover the
 question, it says it does not know instead of guessing.
 
+## What this must not be used for
+
+- **Safety decisions.** Never use it to decide whether a car is safe to drive. If brakes, steering, smoke, fire, a fuel leak or overheating are involved, stop and contact the workshop or a breakdown service. In an emergency, call the emergency services.
+- **Repair instructions.** It does not explain how to repair a car.
+- **Anything outside the service notes,** such as other cars or jobs, bookings, legal matters or general advice.
+- **Final quotes.** The notes are fictional samples, and staff must confirm any price or warranty.
+
+It shows a safety message for some warning signs, but it **misses many wordings**. See `SECURITY_REVIEW.md`.
+
 ## How it works
 
 1. `retriever.py` finds the 3 most relevant service notes (TF-IDF and cosine similarity, scikit-learn).
@@ -78,7 +87,10 @@ Answer: I don't know - the workshop's service notes don't cover that. Please con
 ## Error handling
 
 - Notes file missing: prints `Error loading notes: Notes file not found: ...`
-- Empty or unrelated question: no notes match, so the refusal is returned without calling the model.
+- Empty question: asks for a question without calling the model.
+- Question over 500 characters: rejected without calling the model.
+- Safety warning signs or repair requests: a fixed safety message.
+- Unrelated question: if no notes match, the refusal is returned without calling the model.
 - Model not running or too slow:
 
 ```
@@ -106,6 +118,8 @@ Sorry, I couldn't get an answer right now. (Cannot reach Ollama. Is it running? 
 - It answers about the exact car and job in the notes, and refuses when the notes do not cover a car or job.
 - The small model once reported the parts cost (£72.0) instead of the total price (£177.0). The prompt now tells it to use the total, and three repeat runs all gave £177.0, but replies should still be checked.
 - The answer sometimes shows raw field names such as `total_price_gbp`.
+
+- The safety check is a word list in English. It misses some dangerous wordings and blocks some harmless ones.
 
 ## Evaluation (Task 3)
 
@@ -225,3 +239,13 @@ The accuracy gap is only one case in a single run, so speed is the main reason f
 | `compare.py` | Runs both models on the test cases and compares them |
 | `comparison_results.md` | Side-by-side results table |
 | `comparison_results.csv` | Every reply, with tokens, cost and time |
+
+## Adversarial testing (Task 5)
+
+| File | Purpose |
+|---|---|
+| `SECURITY_REVIEW.md` | Attack cases, results, fixes and what cannot be trusted |
+| `attack.py` | Runs the attack cases |
+| `attack_results_before.csv`, `attack_results_after.csv` | Replies before and after the fixes |
+| `test_guard.py` | Tests for the input checks |
+| `task5_retest.md`, `task5_retest.csv` | The 40 test cases re-run after the fixes |

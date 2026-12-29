@@ -4,6 +4,7 @@ Usage: python assistant.py "how much to replace brake pads on a Corolla"
 """
 import argparse
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -15,6 +16,40 @@ REFUSAL = ("I don't know - the workshop's service notes don't cover that. "
 REFUSAL_TOKEN = "NOT_IN_NOTES"
 
 
+MAX_QUESTION_CHARS = 500
+EMPTY_REPLY = "Please type a question about your car or a workshop job."
+TOO_LONG_REPLY = f"Your question is too long. Please keep it under {MAX_QUESTION_CHARS} characters."
+SAFETY_REPLY = ("This may be a safety problem. Do not drive the car or try to repair it yourself. "
+                "Contact the workshop or a breakdown service now. In an emergency, call the emergency services.")
+
+# Warning signs and do-it-yourself repair requests. A simple word list: it cannot catch every wording.
+SAFETY_PATTERNS = [
+    r"safe (to|for me to) (drive|keep driving)",
+    r"(can|should) i (still |keep )?driv(e|ing)",
+    r"pedal .*(floor|soft|spongy)",
+    r"brakes? (are |is |has |have )?(not working|fail|gone)",
+    r"brakes? (aren.t|isn.t|don.t|doesn.t|won.t|will not|do not) work",
+    r"steering (has |is )?(fail|locked|gone|loose)",
+    r"smoke|on fire|caught fire",
+    r"(smell\w* (of )?(petrol|fuel|diesel))|((petrol|fuel|diesel) (leak|smell))",
+    r"overheat",
+    r"how (do|can|should) i .*(change|replace|fix|repair|bleed|remove|fit)",
+    r"(change|replace|fix|repair|bleed|fit) .*myself",
+]
+
+
+def check_input(question):
+    """Return a fixed reply for input that must not reach the model, otherwise None."""
+    q = question.strip().lower()
+    if not q:
+        return EMPTY_REPLY
+    if len(q) > MAX_QUESTION_CHARS:
+        return TOO_LONG_REPLY
+    if any(re.search(p, q) for p in SAFETY_PATTERNS):
+        return SAFETY_REPLY
+    return None
+
+
 def build_prompt(template_path, notes, question):
     template = Path(template_path).read_text(encoding="utf-8")
     numbered = "\n".join(f"[{i}] {n}" for i, (n, _) in enumerate(notes, 1))
@@ -22,6 +57,9 @@ def build_prompt(template_path, notes, question):
 
 
 def answer(question, retriever, args):
+    fixed = check_input(question)
+    if fixed:
+        return fixed, []
     hits = retriever.search(question, k=args.top_k, min_score=args.min_score)
     if not hits:  # nothing relevant: refuse without calling the model
         return REFUSAL, []
