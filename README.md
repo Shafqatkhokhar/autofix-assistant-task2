@@ -4,6 +4,23 @@ A command-line assistant that answers customer questions using only
 AutoFix Workshop's sample service notes. If the notes do not cover the
 question, it says it does not know instead of guessing.
 
+**Live demo:** https://autofix-assistant-shafqt.streamlit.app
+
+## Handover summary
+
+| Topic | Detail |
+|---|---|
+| What it does | Answers questions about prices, labour and warranty from the workshop's service notes, and shows the notes used |
+| Where it runs | Streamlit Community Cloud (free) |
+| Model | `openai/gpt-oss-20b` on Groq ([why](#model-comparison-task-4)) |
+| Test results | 40/40 correct, refusal rate 37.5% as expected (29 December 2026) |
+| Cost per reply | About $0.000040 at paid list price (about $0.04 per 1,000 questions). Nothing is paid on the free tier |
+| Run it locally | `pip install -r requirements.txt`, set `GROQ_API_KEY`, then `streamlit run app.py` |
+| Redeploy | Follow [DEPLOY.md](DEPLOY.md) |
+| Limits | See the next section and [SECURITY_REVIEW.md](SECURITY_REVIEW.md) |
+
+**Before real use:** replace the fictional notes in `data/service_notes.json` with checked workshop notes (no customer personal data), then re-run the tests. Every visitor shares one free Groq key, so heavy use can reach the daily limit. A free app sleeps when unused and may need waking.
+
 ## What this must not be used for
 
 - **Safety decisions.** Never use it to decide whether a car is safe to drive. If brakes, steering, smoke, fire, a fuel leak or overheating are involved, stop and contact the workshop or a breakdown service. In an emergency, call the emergency services.
@@ -104,6 +121,8 @@ Sorry, I couldn't get an answer right now. (Cannot reach Ollama. Is it running? 
 | `assistant.py` | Command-line program and refusal logic |
 | `retriever.py` | Loads notes and finds the best matches |
 | `llm.py` | Calls the local Ollama model or the Groq model |
+| `app.py` | The web page |
+| `DEPLOY.md` | How to put the app back online |
 | `prompt.txt` | The prompt, kept separate so it can be edited and tested |
 | `data/service_notes.json` | Sample service notes from Task 1 |
 | `test_retriever.py` | Tests for the retrieval step |
