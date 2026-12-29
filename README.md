@@ -19,7 +19,7 @@ question, it says it does not know instead of guessing.
 | Redeploy | Follow [DEPLOY.md](DEPLOY.md) |
 | Limits | See the next section and [SECURITY_REVIEW.md](SECURITY_REVIEW.md) |
 
-**Before real use:** replace the fictional notes in `data/service_notes.json` with checked workshop notes (no customer personal data), then re-run the tests. Every visitor shares one free Groq key, so heavy use can reach the daily limit. A free app sleeps when unused and may need waking.
+**Before real use:** replace the fictional notes in `data/service_notes.json` with checked workshop notes (no customer personal data), then re-run the tests. Every visitor shares one free Groq key, so heavy use can reach the daily limit. A free app sleeps when unused and may need waking. If the daily limit is reached, visitors see the same "unavailable" message as for any other fault, so check the app logs to tell them apart.
 
 ## What this must not be used for
 

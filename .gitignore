@@ -2,3 +2,6 @@
 __pycache__/
 oracleJdk-27/
 prompt_test.txt
+
+.env
+.streamlit/secrets.toml
